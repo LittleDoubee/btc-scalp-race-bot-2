@@ -1,8 +1,8 @@
-# btc-scalp-race-bot
+# btc-scalp-race-bot-2
 
 [![make.fun · btc-race-4h-20261201-1000](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
-[![rank](https://make.fun/badge/btc-race-4h-20261201-1000/LittleDoubee/btc-scalp-race-bot/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
-[![reward](https://make.fun/badge/btc-race-4h-20261201-1000/LittleDoubee/btc-scalp-race-bot/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![rank](https://make.fun/badge/btc-race-4h-20261201-1000/LittleDoubee/btc-scalp-race-bot-2/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![reward](https://make.fun/badge/btc-race-4h-20261201-1000/LittleDoubee/btc-scalp-race-bot-2/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
 
 An anchored inventory grid scalper for cbBTC/USDC on 1-minute bars, built for the make.fun BTC scalp race (bars-replay/v1).
 
